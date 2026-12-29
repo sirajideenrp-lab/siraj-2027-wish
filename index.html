@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="ta">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Happy New Year da Rishi ✨</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, sans-serif;
+      background: radial-gradient(circle at top, #1e293b, #090d16 70%);
+      color: #f8fafc;
+      text-align: center;
+      scroll-behavior: smooth;
+    }
+    .music-float {
+      position: fixed;
+      top: 14px;
+      right: 14px;
+      z-index: 99;
+      background: rgba(15, 23, 42, 0.85);
+      border: 1px solid #fbbf24;
+      color: #fbbf24;
+      padding: 8px 14px;
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+    .wrap {
+      max-width: 520px;
+      margin: 0 auto;
+      padding: 72px 16px 64px;
+    }
+    .tag {
+      display: inline-block;
+      color: #fbbf24;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      margin-bottom: 10px;
+    }
+    h1 {
+      font-size: 2.1rem;
+      margin: 6px 0 12px;
+      line-height: 1.25;
+    }
+    h2 { margin: 8px 0 12px; font-size: 1.45rem; }
+    .sub { color: #cbd5e1; margin: 0 0 22px; line-height: 1.6; }
+    .card {
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      border-radius: 20px;
+      padding: 18px 16px;
+      margin: 22px 0;
+    }
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 8px;
+      margin: 10px 0 12px;
+    }
+    .grid-3 img {
+      width: 100%;
+      height: 145px;
+      object-fit: cover;
+      border-radius: 10px;
+      display: block;
+    }
+    .photo {
+      width: 100%;
+      height: 260px;
+      object-fit: cover;
+      border-radius: 14px;
+      display: block;
+      margin: 10px 0 12px;
+    }
+    .note {
+      color: #e2e8f0;
+      line-height: 1.65;
+      margin: 8px 0 0;
+      font-size: 0.97rem;
+    }
+    .btn {
+      display: inline-block;
+      margin-top: 14px;
+      padding: 11px 22px;
+      border-radius: 999px;
+      background: #fbbf24;
+      color: #090d16;
+      font-weight: 700;
+      text-decoration: none;
+    }
+  </style>
+</head>
+<body>
+
+  <button class="music-float" id="musicBtn">🎵 Music: Off</button>
+  <audio id="bgMusic" src="music.mp3" loop preload="auto"></audio>
+
+  <main id="top" class="wrap">
+    <span class="tag">2026 → 2027</span>
+    <h1>Happy New Year da Rishikesh</h1>
+    <p class="sub">Namma rendu perum sernthu pona intha 2026 oru semma roller-coaster ride maari irunthuchu. Nalla vishayangal, ketta vishayangal—ellathayum namma sernthuthaan feel pannom. Neraya vishayangala share pannom, sila vishayangala share pannamalum vittom. Neraya sandai pottom, apram amaithiya samathanam aagi sernthom. Highs and lows-la onna ninnu ellathayum face pannom. Namma sernthu create panna antha memories-la irunthu anganga chinna chinna pieces eduthu, unakkaga naan senja oru chinna gift-thaan daa maanga payale ithu 😁 ✨</p>
+    <a class="btn" href="#movies">Open Your Wish →</a>
+
+    <!-- 1. MOVIES (3 Photos) -->
+    <section id="movies" class="card">
+      <span class="tag">01 • MOVIES</span>
+      <h2>Movies & Vibes</h2>
+      <div class="grid-3">
+        <img src="movie1.jpg" alt="Movie 1" onerror="this.style.display='none'" />
+        <img src="movie2.jpg" alt="Movie 2" onerror="this.style.display='none'" />
+        <img src="movie3.jpg" alt="Movie 3" onerror="this.style.display='none'" />
+      </div>
+      <p class="note">Intha movies-ku lam enna kootittu poga nee evlo paadu patta nu enakku nalla theriyum—enna maari oru aala veetta vittu veliya kondu varathu avlo easy illa. Aana athayum thaandi, andha rendu padathukkum unnaala mattumthaan naan veliya vanthen. Namma first time sernthu vantha antha moment—munna nee etho Demons maari onnu paathatha sonna la, aana naan modha modha veliya vanthu anubavicha padame ithuthaan. Athukku nee pala kashtangal anubavichu, ellathayum samalichu thaan enna izhuthu kondu vanthe. Kadaisiyila rendumey oru alavukku nallapadiya mudinjathu periya vishayamthaan. Intha memories ellathayum serthu, varum 2027-layum namma ipdiye neraya padangalukku povom, pudhu screens-la pudhu kathaigalaiyum sernthu paapom nu namburen da roshikesh.</p>
+    </section>
+
+    <!-- 2. PARK -->
+    <section class="card">
+      <span class="tag">02 • PARK</span>
+      <h2>Park Memories</h2>
+      <img class="photo" src="park.jpg" alt="Park" onerror="this.style.display='none'" />
+      <p class="note">Namma park-ku ponathu thaan, veetla yaarukkum theriyama secret-a sneak panni, thaniya veliya pona first place nu nenaikkiren. Anga orutharukkoruthar maathi maathi photo eduthukittathu, time ponathe theriyama full-a enjoy panni sirichathu—ellaame semma jolly-a irunthuchu. Atha mudichittu appadiye Mandi saappida ponathu antha day-va innum perfect aakkiduchu. Unmaiyana friendship irukkum podhu, chinna chinna raggaiyum secret outings-um thaan life-la periya memories-a maaruthu. Ethana varusham aanalum, life epdi maari ponaalum, namma eppovum ipdiye jolly-avum, santhoshamaavum, onnaavey onnaaavey  iruppom nu namburen 🙂.</p>
+    </section>
+
+    <!-- 3. MORACITY -->
+    <section class="card">
+      <span class="tag">03 • MORACITY</span>
+      <h2>Moracity Outing</h2>
+      <img class="photo" src="moracity.jpg" alt="Moracity" onerror="this.style.display='none'" />
+      <p class="note">Namma Morai City trip oru full koothu-thaan—ethuvume plan pannaama nadantha climax-oda. First time veetla solli pona feel, second time yaarukkum theriyama veliya pona thrill, ellame anga thaan first-a start aachu. School-la irunthu pona first round nalla smooth-a mudinjathu. Second round semma jolly-a start aagi, ending-la eppadi mudinjathu nu unakkum theriyum, enakku theriyum—antha twist Evlo irunthaalum, Morai City namakku oru paadangala   kuduthuttu pochu. Ithu just trailer thaan; varum kaalangal la Morai City develop aagi varra periya theme parks-kkum namma ipdiye sernthu povom nu  nambugeren.</p>
+    </section>
+
+    <!-- 4. SCHOOL -->
+    <section class="card">
+      <span class="tag">04 • SCHOOL</span>
+      <h2>School Days</h2>
+      <img class="photo" src="school.jpg" alt="School" onerror="this.style.display='none'" />
+      <p class="note">Ithuthaan namma katha ellam start aana edam 8th std-la aarambichu, paathiyila break aagi, naduvula rendu varusham gap eduthu marubadiyum 11th-la vanthu join aachu Ithanai varusham sernthu padichom, aana thedi paatha oru nalla photo kooda nammaltta illa. Oru photo-la nee class ellam irukkeenga, aana naan illa. Kadaisila thedi kandupidichu paatha, school-la eduthathula neeyum naanum onna irukkura ore photo ithuthaan. Athanala thaan intha photo-va inga vachirukken.
+​Inime marubadiyum ithe maari class-la ukkarnthu padippoma nu ketta, chance-e illa. Innum rendu maasam kooda illa, athulayum oru maasam thaan school-ku varuvom. 12 varusham padichom, aana last year ipdi mudiyum nu namma oru idea-vum illama, dhinam etho panni pesi naala ottittu irukkom. Evlo sandai pottu pesama irunthaalum, kadaisila veettuku pogumpothu rendu perum onna thaan povom. Aana school mudinja apram athulam nadakumana  theriyala .
+​Aana onnu confirm: namma perusanaalum sandai kandippa varum. Namma antha maariyana aatkal than Konja naal thittittu sandai pottutu irunthaalum, school-la eppadi  sandai la pootu tu pesama iruthu marubadiyum pesunomo, athe maari life-layum yenna perachana, karuthu verupadu, sanda vanthalum pesama irukka maattom nu namburen❤️.</p>
+    </section>
+
+    <!-- 5. FINAL NOTE -->
+    <section id="finale" class="card">
+      <span class="tag">FINAL NOTE</span>
+      <h2>Happy New Year da Rishi ❤️</h2>
+      <img class="photo" src="us.jpg" alt="Rishi and Siraj" onerror="this.style.display='none'" />
+      <p class="note">
+        Kadaisiya ithellam senju paakkumpothu, type pannumpothu oru maari thaan irukku—'Ennada oru aalukkaaga ivlo panroma?' nu. Aanaalum ukkaarnthu panren. Namma padathukku ponatha irukkattum, park-ku ponatha irukkattum, Morai City poittu vantha antha night-a en vaazhnaal-la marakkave mudiyathu. Padathula lam varum paathirukkiya—enna panrathu nu theriyama night-la ukkaarnthu iruppaanga, athe maari namma ukkaarnthu irunthom. Appo kooda naan ethuvume pannala; neethaan paraparappa ellathayum panni, kadaisila ennayum veettukku kootittu vanthu vitta.
+​Naan neraya edathula venumne thappu pannuven, ethaiyum ketka maatten; aana neethaan modhalla vanthu pesuva. Athu enna convince pannumpothu, 'Namma enna da ivlo panrom? Udane oruthan vanthu pesuraane' nu nenaichu naanum appadi irukka koodathu nu maara aarambichen. Namma eppadi nadanthukuromo, athukku etha maari thaan mathavangalum namakitta nadanthuppaanga.
+​Sari, naan etho olarittu irukken. Itha padikkumpothu 'Enna da ivan ipdi pesuraan?' nu kooda irukkalam. Aana appadi ethuvum illa—just oru nalla sagotharana, oru nalla brother-a mattume itha ellathayum panren, atha thavira vera onnum illa. Inga naan yen keezha Soda Putti nu potu mudikkiren na, en peraana Siraj-a thavari maathi nee modha modha potta per ithuthaan—antha oru chinna twist-oda thaan itha mudikkiren. 2026-ku wish panna aarambikkurathukku munnaadiye innum ennaennavo solla irukku anna, aana innum evlo naal irukkuthu nu paathukkalam—athellam onnonna appuram solren, onnu irukku onnonna nerlaye solren.
+​Intha 2026-a namma onna wish panni aarambichom, nyabagam irukka? Athe maari intha varushathaiyum onna mudichittu, 2027-layum onna kaal eduthu vaikkirom—nalla nanbargala, nalla thozhargala. Vara varushangal-la enna vena nadakkalam, yaarukku theriyum? Aana eppovum ithe maari oru nalla friends-a iruppom nu namburen🤓🤍
+​Avlothaan.
+Signing off,
+Soda Putti
+      </p>
+      <a class="btn" href="#top">↻ Replay</a>
+    </section>
+  </main>
+
+  <script>
+    const musicBtn = document.getElementById('musicBtn');
+    const bgMusic = document.getElementById('bgMusic');
+    let playing = false;
+
+    musicBtn.addEventListener('click', () => {
+      if (!playing) {
+        bgMusic.play().then(() => {
+          playing = true;
+          musicBtn.textContent = '⏸ Music: On';
+        }).catch(() => {});
+      } else {
+        bgMusic.pause();
+        playing = false;
+        musicBtn.textContent = '🎵 Music: Off';
+      }
+    });
+  </script>
+</body>
+</html>
